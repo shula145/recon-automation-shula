@@ -1,0 +1,16 @@
+[2026-03-27 09:13:34] INFO: Memulai Recon Automation...
+[2026-03-27 09:13:34] INFO: Scanning: google.com tesla.com microsoft.com github.com hackerone.com
+[2026-03-27 09:13:34] INFO: Scanning: tesla.com
+[2026-03-27 09:13:34] INFO: Scanning: microsoft.com
+[2026-03-27 09:13:34] INFO: Scanning: github.com
+[2026-03-27 09:13:34] INFO: Scanning: hackerone.com
+[2026-03-27 09:13:34] INFO: Memfilter live hosts...
+[2026-03-27 09:13:34] INFO: Recon Selesai!
+[2026-03-28 00:10:43] INFO: Memulai Recon Automation...
+[2026-03-28 00:10:43] INFO: Scanning: google.com
+[2026-03-28 00:10:43] INFO: Scanning: tesla.com
+[2026-03-28 00:10:43] INFO: Scanning: microsoft.com
+[2026-03-28 00:10:43] INFO: Scanning: github.com
+[2026-03-28 00:10:43] INFO: Scanning: hackerone.com
+[2026-03-28 00:10:43] INFO: Memfilter live hosts...
+[2026-03-28 00:10:43] INFO: Recon Selesai!
